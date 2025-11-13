@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>You are enough — Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styleynna.css">
+</head>
+<body>
+    <div class="bg-image"></div>
+    <div class="overlay"></div>
+    <main>
+        <header class="main-header">
+            <div class="header-content">
+                <img src="src/download-removebg-preview.png" alt="" class="header-img">
+                <div class="header-title-group">
+                    <h1 class="accent-text">You are enough</h1>
+                    <p class="subtitle accent-text">It's okay to rest,<br>It's okay to feel,<br>You are enough</p>
+                </div>
+            </div>
+            <nav class="nav" aria-label="Main navigation">
+                <a class="nav-btn" href="ynnaweb.html" data-page="home">Home</a>
+                <a class="nav-btn" href="service.html" data-page="services">Services</a>
+                <a class="nav-btn" href="about.html" data-page="about">About Us</a>
+                <a class="nav-btn" href="contact.html" data-page="contact">Contact</a>
+            </nav>
+
+            <div class="nav-stock-img">
+                <img src="src/erminsane-removebg-preview.png" alt="" />
+            </div>
+            <div class="steps-row">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Connect with me</h3>
+                    <p>Reach out and share a bit about where you are in your journey. We’ll take the time to understand your needs and set clear intentions for our sessions together.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Start your path</h3>
+                    <p>Begin exploring gentle guidance and mindful practices designed to bring clarity, calm, and direction to your daily life.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Find yourself</h3>
+                    <p>Through reflection and support, discover your inner strength and uncover the version of yourself that feels authentic, balanced, and at peace.</p>
+                </div>
+            </div>
+        </header>
+
+        <section class="expect-section">
+            <div class="expect-content">
+                <div class="img-card">
+                    <img src="src/images__2_-removebg-preview.png" alt="" class="img">
+                </div>
+                <div class="expect-info">
+                    <h2>What to expect?</h2>
+                    <ul>
+                        <li>A welcoming, non-judgmental space to share your story.</li>
+                        <li>Step-by-step support throughout your journey.</li>
+                        <li>Practical tools and compassionate guidance tailored to you.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- bahay page and the main shiba* content-->
+        <section class="info-section">
+            <div class="info-container page-content">
+                <div class="info-box" id="affirmations" tabindex="0">
+                    <h2>Daily Affirmations</h2>
+                    <p>Start your day with positivity.</p>
+                    <button onclick="showAffirmation()">Get Affirmation</button>
+                    <div id="affirmation-result"></div>
+                </div>
+                <div class="info-box" id="selfcare" tabindex="0">
+                    <h2>Self-Care Tips</h2>
+                    <p>Little steps to a better you.</p>
+                    <button onclick="showTip()">Show Tip</button>
+                    <div id="tip-result"></div>
+                </div>
+                <div class="info-box" id="story" tabindex="0">
+                    <h2>Share Your Story</h2>
+                    <p>Your voice matters.</p>
+                    <button onclick="toggleStoryForm()">Share Now</button>
+                    <form id="story-form" class="hidden" onsubmit="submitStory(event)">
+                        <textarea placeholder="Share your thoughts..." required></textarea>
+                        <button type="submit">Send</button>
+                    </form>
+                    <div id="story-result"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="additional-info">
+            <p>💗 Need help? <a href="https://findahelpline.com/" target="_blank" rel="noopener">Find a helpline near you</a></p>
+            <p>Remember: You are loved and appreciated.</p>
+        </section>
+    </main>
+    <script src="scriptynna.js"></script>
+</body>
+</html>
